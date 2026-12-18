@@ -39,7 +39,7 @@ Match the two endpoints of the red line to your board:
    ```sh
    dfu-util -l
    ```
-4. If the calculator has entered DFU and is detected on the computer, you can remove the bridge and continue to step 4. If not, check the bridge and USB connection, then try again.
+4. If the calculator has entered DFU and is detected on the computer, continue to step 4. If not, check the bridge and USB connection, then try again.
 
 If the device is missing, check the data cable and [USB permissions or drivers](/how-to/usb-troubleshooting).
 Unplug USB before adjusting the bridge, then try again. Do not reconnect the battery while repositioning it.
