@@ -1,0 +1,21 @@
+diff --git a/gen/bundle.js b/gen/bundle.js
+index e15b8d3c5ba7a96960e45b16d497c808c3fc42b1..16bf8670167263ad481811649f807e149f0d87dc 100644
+--- a/gen/bundle.js
++++ b/gen/bundle.js
+@@ -717,10 +717,9 @@ var modules = async (fetch3) => ({
+   "llvm.core3.wasm": await fetch3(new URL("./llvm.core3.wasm", import.meta.url)).then(compileWasmModule),
+   "llvm.core4.wasm": await fetch3(new URL("./llvm.core4.wasm", import.meta.url)).then(compileWasmModule)
+ });
+-var filesystem = async (fetch3) => ({
+-  "usr": await fetch3(new URL("./llvm-resources.tar", import.meta.url)).then((resp) => resp.arrayBuffer()).then(unpackTarFilesystem)
+-});
+-var totalSize = 104146055;
++// LibreCalc only runs ld.lld, which needs none of Clang's headers.
++var filesystem = async (fetch3) => ({});
++var totalSize = 74511495;
+ 
+ // gen/llvm.js
+ function instantiate(getCoreModule, imports, instantiateCore = WebAssembly.instantiate) {
+diff --git a/gen/llvm-resources.tar b/gen/llvm-resources.tar
+deleted file mode 100644
+index 020d2b1ca43680acba045c46a1f4258f6f96cbe0..0000000000000000000000000000000000000000

@@ -1,0 +1,28 @@
+{
+  "name": "librecalc-docs",
+  "private": true,
+  "type": "module",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": ">=12.0.0 <13.0.0"
+    }
+  },
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs",
+    "test": "node --test tests/*.test.js",
+    "eadk": "mkdir -p docs/public/flasher && llvm-objcopy --strip-debug ${LIBRECALC:-../LibreCalc}/build/eadk.a docs/public/flasher/eadk.a",
+    "firmware": "mkdir -p docs/public/flasher && cp ${LIBRECALC:-../LibreCalc}/build/librecalc-bootloader.dfu ${LIBRECALC:-../LibreCalc}/build/librecalc-firmware.dfu docs/public/flasher/"
+  },
+  "allowScripts": {
+    "esbuild@0.21.5": true
+  },
+  "devDependencies": {
+    "@yowasp/clang": "22.0.0-git20695-13",
+    "mermaid": "11.4.1",
+    "vitepress": "^1.6.4",
+    "vitepress-plugin-mermaid": "2.0.17"
+  }
+}

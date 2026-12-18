@@ -1,0 +1,29 @@
+/* Shared colours for the diagram components. `kind` names map to VitePress palette tokens,
+   which already switch between light and dark mode. */
+.dg { margin: 20px 0; font-size: 13px; line-height: 1.4; }
+.dg-title { font-size: 13px; font-weight: 600; color: var(--vp-c-text-2); margin-bottom: 8px; }
+.dg code { font-size: 12px; }
+
+.dg-k-default { --dg-bg: var(--vp-c-default-soft); --dg-fg: var(--vp-c-text-1); --dg-bd: var(--vp-c-divider); }
+.dg-k-brand   { --dg-bg: var(--vp-c-indigo-soft); --dg-fg: var(--vp-c-indigo-1); --dg-bd: var(--vp-c-indigo-2); }
+.dg-k-boot    { --dg-bg: var(--vp-c-purple-soft); --dg-fg: var(--vp-c-purple-1); --dg-bd: var(--vp-c-purple-2); }
+.dg-k-data    { --dg-bg: var(--vp-c-green-soft);  --dg-fg: var(--vp-c-green-1);  --dg-bd: var(--vp-c-green-2); }
+.dg-k-warn    { --dg-bg: var(--vp-c-yellow-soft); --dg-fg: var(--vp-c-yellow-1); --dg-bd: var(--vp-c-yellow-2); }
+.dg-k-danger  { --dg-bg: var(--vp-c-red-soft);    --dg-fg: var(--vp-c-red-1);    --dg-bd: var(--vp-c-red-2); }
+.dg-k-free    { --dg-bg: transparent;             --dg-fg: var(--vp-c-text-3);   --dg-bd: var(--vp-c-divider); }
+
+.dg-box {
+  background: var(--dg-bg); color: var(--dg-fg); border: 1px solid var(--dg-bd); border-radius: 6px;
+}
+.dg-k-free.dg-box { border-style: dashed; }
+.dg-note { color: var(--vp-c-text-2); font-size: 12px; }
+.dg-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; font-size: 12px; color: var(--vp-c-text-2); }
+.dg-legend span::before {
+  content: ''; display: inline-block; width: 10px; height: 10px; margin-right: 5px; vertical-align: -1px;
+  border-radius: 3px; background: var(--dg-bg); border: 1px solid var(--dg-bd);
+}
+.dg-box code { word-break: break-all; }
+
+/* Mermaid wraps labels in <p>; VitePress's paragraph spacing would clip them. */
+.vp-doc .mermaid p { margin: 0; line-height: 1.5; }
+.vp-doc .mermaid { margin: 20px 0; }

@@ -1,0 +1,4 @@
+allowBuilds:
+  esbuild: true
+patchedDependencies:
+  '@yowasp/clang': patches/@yowasp__clang.patch
