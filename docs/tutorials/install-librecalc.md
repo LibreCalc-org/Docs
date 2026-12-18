@@ -18,8 +18,8 @@ depends on your version:
 | Your version | Unlock with |
 |---|---|
 | Below `16.3.0` | Nothing: already unlocked. Ask on [Discord](https://discord.gg/D8dKsYvVSR) for the direct DFU steps |
-| `16.3.0` – `26.3.0` | [Slothax-N0120](https://slothax.andrei1010.dev/) |
-| `26.4.0` – `26.4.1` | [Librehax](https://librehax.andrei1010.dev/) |
+| `16.3.0` – `26.3.0` | [Slothax-N0120](https://slothax.librecalc.nl/) |
+| `26.4.0` – `26.4.1` | [Librehax](https://librehax.librecalc.nl/) |
 | `26.4.2` and above | No public exploit yet |
 
 The exploit site walks you through unlocking. After you have installed the LibreCalc bootloader and OS, check out the
