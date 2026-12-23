@@ -40,5 +40,5 @@ Each mode is a separate device to Windows, so repeat this for the ROM DFU (`DFU 
 ## Still nothing
 
 - Only Chromium-based browsers have WebUSB.
-- Close other programs that may hold the device: another flasher tab, `dfu-util`, NumWorks' site.
+- Close other programs that may hold the device: another flasher tab, `dfu-util`, NumWorks' site, or the [laptop browser bridge](/how-to/browse-web#option-a-connect-a-laptop-over-usb).
 - Ask on [Discord](https://discord.gg/D8dKsYvVSR).
