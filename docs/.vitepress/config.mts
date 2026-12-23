@@ -56,6 +56,7 @@ export default withMermaid(defineConfig({
             { text: 'Fix USB Connection Problems', link: '/how-to/usb-troubleshooting' },
             { text: 'Manage NWA Apps', link: '/how-to/manage-apps' },
             { text: 'Manage Python Scripts', link: '/how-to/manage-python' },
+            { text: 'Browse the Web', link: '/how-to/browse-web' },
           ],
         },
         {
@@ -83,6 +84,7 @@ export default withMermaid(defineConfig({
             { text: 'How External Apps Run', link: '/reference/librecalc/external-apps' },
             { text: 'NWA Format', link: '/reference/librecalc/nwa-format' },
             { text: 'LCAP & LCPY Protocols', link: '/reference/librecalc/lcap-protocol' },
+            { text: 'Browser & LCNT', link: '/reference/librecalc/browser' },
             { text: 'lcnwa.py & lcpy.py', link: '/reference/librecalc/cli-tools' },
             { text: 'USB & DFU', link: '/reference/librecalc/usb-dfu' },
             { text: 'Epsilon Compatibility', link: '/reference/librecalc/epsilon-compatibility' },
